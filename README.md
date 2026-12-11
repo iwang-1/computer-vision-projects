@@ -1,5 +1,7 @@
 # computer-vision-projects
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 Six computer vision notebooks in Python (NumPy, OpenCV, PyTorch). Each one implements an algorithm
 from scratch where it can and shows the results in the saved output.
 
